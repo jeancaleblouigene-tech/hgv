@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+    <title>Contactez-Nous</title>
+    /* Réinitialisation des styles par défaut */
+   body, h2, form, label, input, textarea, 
+     button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; 
+ }
+ body{
+    background-color: rgb(255, 255, 255);
+ }
+
+/* Style du conteneur du formulaire */
+ .form-container {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 100px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(247, 190, 3, 0.959);
+    width: 100%; max-width: 400px;
+    align-content: center;
+ }
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+ }
+
+ /* Style des groupes de champs */
+ .form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Style du bouton */
+ button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+ }
+
+button:hover {
+    background-color: #eda9f0;
+}
+h1{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: large;
+    color: rgba(5, 27, 146, 0.842);
+    background-color: rgb(240, 161, 150);
+}
+    </style>
+</head>
+<body>
+    <h1>Pour toutes informations complémentaires, Contactez-nous</h1>
+    <div class="form-container">
+        <h2>Contactez-nous</h2>
+        <form action="#" method="post">
+            <div class="form-group">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required> 
+    </div>
+            <div class="form-group">
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+             <div class="form-group">
+        <label for="sujet">Sujet :</label>
+        <input type="text" id="sujet" name="sujet" required>
+    </div>
+            <div class="form-group">
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+    </div>
+        <button type="submit">Envoyer</button>
+    </form>
+    </div>   
+</body>
+</html>

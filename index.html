@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haitian Gospel Voices</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body>
+    <!--Header--> 
+    <header>
+        <h1>HGV Entreprise Culturelle </h1>
+        <div class="container">
+        <div class="header-content">
+            <div class="Logo">
+                <div class="logo-icon"> <img src="logo gospel 2 Or.jpg" alt="" width="80" height="80">   
+                </div>
+            </div>
+            <nav> 
+    <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="Informations.html">Informations</a></li>
+            <li><a href="Formations.html">Formations</a></li>
+            <li><a href="Events.html">Events</a></li>
+            <li><a href="Contactez-Nous.html">Contactez-Nous</a></li>
+            <li><a href="Conexion.html">Conexion</a></li>
+        </ul>
+    </nav>
+        </div>
+    </div>
+    </header>
+    <br>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="scrolling-text">
+        <p>Date d'événement à venir: Lancement du gospel évangélique à la fin de cette année; le 30 Novembre 2025.</p>
+        </div>
+    </section>
+<p>
+        Haitian Gospel Voices (HGV) est une entreprise culturelle qui offre aux talents une scène pour évoluer et des ateliers artistiques créatifs. <br>
+        Cette institution oeuvre dans le secteur évangélique et culturel. Elle est basée dans la ville de Jacmel.
+    </p>
+    <br>
+
+    <!-- Photos en étoile -->
+ <section class="gallery" id="galerie">
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="IMG_3654.jpg" alt="" width="250" height="200">
+        </div>
+        <div class="gallery-item">
+           <img src="IMG5.jpg" alt="" width="250" height="200"> 
+        </div>
+            <div class="gallery-item">
+           <img src="IMG_1702.jpg" alt="" width="250px" height="200">
+            </div>
+        <div class="gallery-item">
+           <img src="IMG_1689.jpg" alt="" width="250px" height="200">
+        </div>
+            <div class="gallery-item">
+                <img src="IMG_1687.jpg" alt="" width="250px" height="200">
+            </div>
+            <div class="gallery-item">
+              <video controls type="" width="250" height="250"> <source src="VID-20250809-WA0008.mp4"></video>  
+            </div>
+    </div>
+    
+        
+ </section>
+</body>
+<!-- Social Media -->
+    <section class="social-section">
+        <div class="container">
+            <h2>Pages promotionnelles de l'entreprise culturelle HGV</h2>
+            <p>Qu'attendez-vous pour rester connecté avec HGV ? Vous pouvez aussi <a href="">supporter</a> l'entreprise de bonne foi.</p>
+            
+            <div class="social-links">
+                <a href="https://facebook.com/haitiangospelvoices" target="_blank" class="social-link">
+                    📘 Facebook
+                </a>
+                <a href="https://youtube.com/HGV" target="_blank" class="social-link">
+                    📹 YouTube
+                </a>
+                <a href="https://tiktok.com/Hgv" target="_blank" class="social-link">
+                    🎵 TikTok
+                </a>
+                <a href="https://instagram.com/Haitiangospelvoices" target="_blank" class="social-link">
+                    📷 Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p> HGV vous aide à découvrir le talent caché en vous. N'hésitez pas à nous rejoindre ou nous contacter  </p>
+            <p>📧 haitiangospelvoices@gmail.com | 📱 +509 48403160 | 📞 +509 32256798</p>
+        </div>
+    </footer>
+<script>
+        // Email functionality
+        function sendEmail() {
+            window.location.href = "mailto:haitiangospelvoices@gmail.com?subject=Demande d'information - HGV&body=Bonjour,%0D%0A%0D%0AJe souhaite obtenir plus d'informations sur votre entreprise culturelle.%0D%0A%0D%0ACordialement,";
+        }
+
+        // WhatsApp functionality
+        function openWhatsApp() {
+            window.open("https://wa.me/50948403160?text=Bonjour HGV, je souhaite obtenir plus d'informations sur le champ d'activité de votre entreprise.", "_blank");
+        }
+
+        // Phone call functionality
+        function makeCall() {
+            window.location.href = "tel:+50948403160";
+        }
+
+        // Form submissions
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            let emailBody = "Devenir membre:%0D%0A%0D%0A";
+            
+            for (let [key, value] of formData.entries()) {
+                emailBody += `${key}: ${value}%0D%0A`;
+            }
+            
+            window.location.href = `mailto:haitiangospelvoices@gmail.com?subject=Demande d'informations - HGV entreprise culturelle&body=${emailBody}`;
+            
+            alert('Votre demande de rendez-vous a été envoyée ! Nous vous contacterons bientôt.');
+            this.reset();
+        });
+
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            let emailBody = "Réservation pour une activité:%0D%0A%0D%0A";
+            
+            for (let [key, value] of formData.entries()) {
+                emailBody += `${key}: ${value}%0D%0A`;
+            }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+</script>    
+</html>
